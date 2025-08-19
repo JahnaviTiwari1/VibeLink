@@ -1,1 +1,29 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+body{
+    background-image: url('https://nypost.com/wp-content/uploads/sites/2/2019/10/older-dating-web.gif');
+    background-size: 100%;
+    object-fit:contain;
+}
+
+footer{
+    margin-top: 40px;
+}
+/* header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+}
+ul {
+    display: flex; 
+    justify-content: end;
+    align-items: flex-end;
+    padding: 10px;
+    padding-right: 20px;
+
+}
+
+
+ */

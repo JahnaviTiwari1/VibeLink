@@ -3,14 +3,19 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-
+import { RajuComponent } from './raju/raju.component';
+import { RaniComponent } from './rani/rani.component';
+import {FormsModule} from '@angular/forms' ;
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    RajuComponent,
+    RaniComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]
